@@ -1,0 +1,11 @@
+# Secrets
+.env
+
+# Local vector databases
+data/qdrant_db/
+data/qdrant_hybrid_db/
+
+# Python and editor files
+__pycache__/
+*.py[cod]
+.vscode/

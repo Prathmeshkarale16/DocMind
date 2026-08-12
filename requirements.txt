@@ -1,0 +1,29 @@
+# PDF ingestion
+PyMuPDF>=1.24.0
+pypdf>=4.2.0
+
+# Dense embeddings and cross-encoder reranking
+sentence-transformers>=3.0.0
+torch>=2.2.0
+
+# Vector database and sparse BM25 retrieval
+qdrant-client>=1.9.0
+rank-bm25>=0.2.2
+fastembed>=0.3.0
+
+# LLM generation
+groq>=0.9.0
+python-dotenv>=1.0.1
+
+# Optional orchestration layer (LangChain)
+langchain>=0.2.0
+langchain-community>=0.2.0
+langchain-groq>=0.1.0
+langchain-qdrant>=0.1.0
+langchain-huggingface>=0.0.3
+langchain-text-splitters>=0.2.0
+
+# Evaluation and utilities
+numpy>=1.26.0
+scikit-learn>=1.4.0
+tqdm>=4.66.0

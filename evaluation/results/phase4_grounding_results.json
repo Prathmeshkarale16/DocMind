@@ -1,0 +1,838 @@
+[
+  {
+    "id": "q_001",
+    "question": "What two types of memory does the RAG model combine?",
+    "answerable": true,
+    "answer": "The RAG model combines **parametric memory** (the knowledge stored in the model’s parameters) with **non‑parametric memory** (retrieved external documents). [1] [2]",
+    "abstained": false,
+    "grounding_label": "grounded",
+    "citation_map": {
+      "1": {
+        "source": "data/papers/retrieval_augmented_generation_2020.pdf",
+        "page": 8,
+        "reranker_score": 4.843740463256836
+      },
+      "2": {
+        "source": "data/papers/retrieval_augmented_generation_2020.pdf",
+        "page": 0,
+        "reranker_score": 1.6586878299713135
+      },
+      "3": {
+        "source": "data/papers/retrieval_augmented_generation_2020.pdf",
+        "page": 0,
+        "reranker_score": 1.1947062015533447
+      },
+      "4": {
+        "source": "data/papers/retrieval_augmented_generation_2020.pdf",
+        "page": 7,
+        "reranker_score": 0.19534382224082947
+      },
+      "5": {
+        "source": "data/papers/retrieval_augmented_generation_2020.pdf",
+        "page": 1,
+        "reranker_score": 0.17473268508911133
+      }
+    }
+  },
+  {
+    "id": "q_002",
+    "question": "What kind of tasks is Retrieval-Augmented Generation designed for?",
+    "answerable": true,
+    "answer": "Retrieval‑Augmented Generation (RAG) is designed for **knowledge‑intensive natural language processing tasks**.  These include open‑domain question answering, fact checking, fact completion, long‑form question answering, Wikipedia article generation, dialogue systems, machine translation, and language‑modeling tasks that benefit from explicit access to external factual knowledge.  RAG combines a pre‑trained generative model with a dense vector index of Wikipedia, enabling it to retrieve and condition on relevant passages for a wide range of such tasks.  [1] [3] [5]",
+    "abstained": false,
+    "grounding_label": "grounded",
+    "citation_map": {
+      "1": {
+        "source": "data/papers/retrieval_augmented_generation_2020.pdf",
+        "page": 0,
+        "reranker_score": 6.240621566772461
+      },
+      "2": {
+        "source": "data/papers/retrieval_augmented_generation_2020.pdf",
+        "page": 0,
+        "reranker_score": 5.517494201660156
+      },
+      "3": {
+        "source": "data/papers/retrieval_augmented_generation_2020.pdf",
+        "page": 7,
+        "reranker_score": 2.4758477210998535
+      },
+      "4": {
+        "source": "data/papers/retrieval_augmented_generation_2020.pdf",
+        "page": 8,
+        "reranker_score": 0.46426063776016235
+      },
+      "5": {
+        "source": "data/papers/retrieval_augmented_generation_2020.pdf",
+        "page": 4,
+        "reranker_score": -0.04031900689005852
+      }
+    }
+  },
+  {
+    "id": "q_003",
+    "question": "What does RAG use as its non-parametric memory?",
+    "answerable": true,
+    "answer": "RAG’s non‑parametric memory is a dense vector index of Wikipedia, which is queried by a pre‑trained neural retriever. [1] [3]",
+    "abstained": false,
+    "grounding_label": "grounded",
+    "citation_map": {
+      "1": {
+        "source": "data/papers/retrieval_augmented_generation_2020.pdf",
+        "page": 0,
+        "reranker_score": 5.83570671081543
+      },
+      "2": {
+        "source": "data/papers/retrieval_augmented_generation_2020.pdf",
+        "page": 8,
+        "reranker_score": 4.8033647537231445
+      },
+      "3": {
+        "source": "data/papers/retrieval_augmented_generation_2020.pdf",
+        "page": 1,
+        "reranker_score": 4.567391395568848
+      },
+      "4": {
+        "source": "data/papers/retrieval_augmented_generation_2020.pdf",
+        "page": 1,
+        "reranker_score": 4.310617446899414
+      },
+      "5": {
+        "source": "data/papers/retrieval_augmented_generation_2020.pdf",
+        "page": 18,
+        "reranker_score": 3.040127754211426
+      }
+    }
+  },
+  {
+    "id": "q_004",
+    "question": "What are the two RAG model formulations introduced in the RAG paper?",
+    "answerable": true,
+    "answer": "The RAG paper introduces two distinct model formulations:\n\n1. **RAG‑Sequence** – a model that treats the retrieved document as a single latent variable and uses the same document to generate the entire target sequence.  \n2. **RAG‑Token** – a model that allows each target token to be conditioned on a potentially different retrieved document, marginalizing over documents token‑by‑token.  \n\nBoth formulations are described in the paper as ways to marginalize over the latent retrieved passages to produce a distribution over generated text. [1]",
+    "abstained": false,
+    "grounding_label": "grounded",
+    "citation_map": {
+      "1": {
+        "source": "data/papers/retrieval_augmented_generation_2020.pdf",
+        "page": 2,
+        "reranker_score": 2.513741970062256
+      },
+      "2": {
+        "source": "data/papers/retrieval_augmented_generation_2020.pdf",
+        "page": 1,
+        "reranker_score": 1.8181954622268677
+      },
+      "3": {
+        "source": "data/papers/retrieval_augmented_generation_2020.pdf",
+        "page": 17,
+        "reranker_score": 0.19631008803844452
+      },
+      "4": {
+        "source": "data/papers/retrieval_augmented_generation_2020.pdf",
+        "page": 5,
+        "reranker_score": -1.4317572116851807
+      },
+      "5": {
+        "source": "data/papers/retrieval_augmented_generation_2020.pdf",
+        "page": 7,
+        "reranker_score": -1.9362399578094482
+      }
+    }
+  },
+  {
+    "id": "q_005",
+    "question": "According to the RAG paper, what advantages can retrieval provide over a parametric-only model?",
+    "answerable": true,
+    "answer": "Retrieval‑augmented generation (RAG) offers several benefits over a purely parametric model.  \n* It produces answers that are judged to be more factual and specific than those from a parametric‑only model such as BART [1].  \n* The non‑parametric memory can be updated at test time (e.g., by swapping in a new index), allowing the model to incorporate new knowledge without any further training, whereas parametric models would require additional fine‑tuning to change their behaviour [2].  \n* Differentiable retrieval improves performance on all evaluated tasks, especially on open‑domain question answering where it is crucial for achieving state‑of‑the‑art results [2].",
+    "abstained": false,
+    "grounding_label": "grounded",
+    "citation_map": {
+      "1": {
+        "source": "data/papers/retrieval_augmented_generation_2020.pdf",
+        "page": 8,
+        "reranker_score": 3.2971746921539307
+      },
+      "2": {
+        "source": "data/papers/retrieval_augmented_generation_2020.pdf",
+        "page": 6,
+        "reranker_score": 3.276945114135742
+      },
+      "3": {
+        "source": "data/papers/retrieval_augmented_generation_2020.pdf",
+        "page": 18,
+        "reranker_score": 2.650388240814209
+      },
+      "4": {
+        "source": "data/papers/retrieval_augmented_generation_2020.pdf",
+        "page": 0,
+        "reranker_score": 1.864915370941162
+      },
+      "5": {
+        "source": "data/papers/retrieval_augmented_generation_2020.pdf",
+        "page": 4,
+        "reranker_score": 1.6915587186813354
+      }
+    }
+  },
+  {
+    "id": "q_006",
+    "question": "What is the main purpose of Dense Passage Retrieval?",
+    "answerable": true,
+    "answer": "The main purpose of Dense Passage Retrieval (DPR) is to provide an efficient retrieval component for open‑domain question answering by indexing all available passages in a low‑dimensional, continuous vector space and retrieving the top‑k passages most relevant to a given question for the downstream reader module. This dense‑representation approach replaces traditional sparse methods (e.g., TF‑IDF, BM25) and is designed to scale to millions of passages while delivering high top‑k retrieval accuracy [1][2].",
+    "abstained": false,
+    "grounding_label": "grounded",
+    "citation_map": {
+      "1": {
+        "source": "data/papers/dense_passage_retrieval_2020.pdf",
+        "page": 0,
+        "reranker_score": 4.2200927734375
+      },
+      "2": {
+        "source": "data/papers/dense_passage_retrieval_2020.pdf",
+        "page": 1,
+        "reranker_score": 4.086017608642578
+      },
+      "3": {
+        "source": "data/papers/dense_passage_retrieval_2020.pdf",
+        "page": 8,
+        "reranker_score": 3.090104103088379
+      },
+      "4": {
+        "source": "data/papers/dense_passage_retrieval_2020.pdf",
+        "page": 3,
+        "reranker_score": 3.0188939571380615
+      },
+      "5": {
+        "source": "data/papers/dense_passage_retrieval_2020.pdf",
+        "page": 1,
+        "reranker_score": 3.01298451423645
+      }
+    }
+  },
+  {
+    "id": "q_007",
+    "question": "Which traditional sparse retrieval method is used as a comparison in the DPR paper?",
+    "answerable": true,
+    "answer": "The DPR paper compares its dense retrieval approach against the traditional sparse retrieval method **BM25**【1】【3】.",
+    "abstained": false,
+    "grounding_label": "grounded",
+    "citation_map": {
+      "1": {
+        "source": "data/papers/dense_passage_retrieval_2020.pdf",
+        "page": 4,
+        "reranker_score": 4.153069496154785
+      },
+      "2": {
+        "source": "data/papers/retrieval_augmented_generation_2020.pdf",
+        "page": 4,
+        "reranker_score": 1.8979246616363525
+      },
+      "3": {
+        "source": "data/papers/dense_passage_retrieval_2020.pdf",
+        "page": 11,
+        "reranker_score": 1.6923587322235107
+      },
+      "4": {
+        "source": "data/papers/dense_passage_retrieval_2020.pdf",
+        "page": 8,
+        "reranker_score": 0.8925778269767761
+      },
+      "5": {
+        "source": "data/papers/dense_passage_retrieval_2020.pdf",
+        "page": 7,
+        "reranker_score": 0.8506739139556885
+      }
+    }
+  },
+  {
+    "id": "q_008",
+    "question": "What neural architecture does DPR use to encode questions and passages?",
+    "answerable": true,
+    "answer": "DPR encodes questions and passages with a **dual‑encoder architecture based on BERT**. Each side of the dual encoder is a BERT‑style transformer that maps the input (question or passage) to a d‑dimensional vector, and the similarity between a question and a passage is computed as the dot product of their respective vectors [3].",
+    "abstained": false,
+    "grounding_label": "grounded",
+    "citation_map": {
+      "1": {
+        "source": "data/papers/dense_passage_retrieval_2020.pdf",
+        "page": 2,
+        "reranker_score": 3.999307632446289
+      },
+      "2": {
+        "source": "data/papers/dense_passage_retrieval_2020.pdf",
+        "page": 4,
+        "reranker_score": 3.7464935779571533
+      },
+      "3": {
+        "source": "data/papers/dense_passage_retrieval_2020.pdf",
+        "page": 1,
+        "reranker_score": 2.05981183052063
+      },
+      "4": {
+        "source": "data/papers/dense_passage_retrieval_2020.pdf",
+        "page": 8,
+        "reranker_score": 0.034271933138370514
+      },
+      "5": {
+        "source": "data/papers/dense_passage_retrieval_2020.pdf",
+        "page": 3,
+        "reranker_score": -0.21155300736427307
+      }
+    }
+  },
+  {
+    "id": "q_009",
+    "question": "What retrieval metric improvement range does DPR report over Lucene-BM25 at top 20?",
+    "answerable": true,
+    "answer": "DPR reports a top‑20 retrieval‑accuracy improvement over Lucene‑BM25 that varies across datasets, ranging from about **8.9 % to 19.3 %** higher accuracy [4].",
+    "abstained": false,
+    "grounding_label": "grounded",
+    "citation_map": {
+      "1": {
+        "source": "data/papers/dense_passage_retrieval_2020.pdf",
+        "page": 5,
+        "reranker_score": 3.6057422161102295
+      },
+      "2": {
+        "source": "data/papers/dense_passage_retrieval_2020.pdf",
+        "page": 4,
+        "reranker_score": 2.9405643939971924
+      },
+      "3": {
+        "source": "data/papers/dense_passage_retrieval_2020.pdf",
+        "page": 11,
+        "reranker_score": 2.8084216117858887
+      },
+      "4": {
+        "source": "data/papers/dense_passage_retrieval_2020.pdf",
+        "page": 4,
+        "reranker_score": 2.713747024536133
+      },
+      "5": {
+        "source": "data/papers/dense_passage_retrieval_2020.pdf",
+        "page": 6,
+        "reranker_score": 1.09517502784729
+      }
+    }
+  },
+  {
+    "id": "q_010",
+    "question": "Why can dense retrieval help with the lexical mismatch problem?",
+    "answerable": true,
+    "answer": "Dense retrieval can mitigate lexical mismatch because it relies on dense, latent‑semantic encodings that map semantically similar terms to nearby vectors. This means that synonyms or paraphrases that use completely different tokens can still be matched effectively—for example, a query containing “bad guy” can retrieve a passage containing “villain” even though the words do not overlap [2]. Moreover, the embedding functions are learnable, allowing the system to adapt the representation to the specific task and further reduce reliance on exact token overlap [2].",
+    "abstained": false,
+    "grounding_label": "hallucinated",
+    "citation_map": {
+      "1": {
+        "source": "data/papers/dense_passage_retrieval_2020.pdf",
+        "page": 0,
+        "reranker_score": 0.946597695350647
+      },
+      "2": {
+        "source": "data/papers/dense_passage_retrieval_2020.pdf",
+        "page": 0,
+        "reranker_score": -0.18115952610969543
+      },
+      "3": {
+        "source": "data/papers/dense_passage_retrieval_2020.pdf",
+        "page": 0,
+        "reranker_score": -1.0854694843292236
+      },
+      "4": {
+        "source": "data/papers/retrieval_augmented_generation_2020.pdf",
+        "page": 6,
+        "reranker_score": -2.518749237060547
+      },
+      "5": {
+        "source": "data/papers/dense_passage_retrieval_2020.pdf",
+        "page": 1,
+        "reranker_score": -2.6012485027313232
+      }
+    }
+  },
+  {
+    "id": "q_011",
+    "question": "What is passage reranking in an information-retrieval pipeline?",
+    "answerable": true,
+    "answer": "Passage reranking is the second stage of a typical question‑answering pipeline. After an initial, fast retrieval step (e.g., BM25) returns a large set of candidate passages, the reranker re‑scores each passage with a more computationally intensive model—often a transformer such as BERT or a cross‑attention reader—and then re‑orders the list so that the most relevant passages appear first. This step estimates a relevance score \\(s_i\\) for each passage \\(d_i\\) with respect to the query \\(q\\) and is crucial for improving downstream answer extraction [1][3].",
+    "abstained": false,
+    "grounding_label": "grounded",
+    "citation_map": {
+      "1": {
+        "source": "data/papers/passage_reranking_with_bert_2019.pdf",
+        "page": 0,
+        "reranker_score": 0.8762671947479248
+      },
+      "2": {
+        "source": "data/papers/dense_passage_retrieval_2020.pdf",
+        "page": 4,
+        "reranker_score": -0.9530099630355835
+      },
+      "3": {
+        "source": "data/papers/dense_passage_retrieval_2020.pdf",
+        "page": 6,
+        "reranker_score": -1.9265636205673218
+      },
+      "4": {
+        "source": "data/papers/dense_passage_retrieval_2020.pdf",
+        "page": 3,
+        "reranker_score": -3.1858341693878174
+      },
+      "5": {
+        "source": "data/papers/attrscore_evaluating_attribution_2023.pdf",
+        "page": 16,
+        "reranker_score": -3.642669200897217
+      }
+    }
+  },
+  {
+    "id": "q_012",
+    "question": "How does BERT improve passage reranking according to the paper?",
+    "answerable": true,
+    "answer": "BERT improves passage re‑ranking by being repurposed as a neural re‑ranker that can directly estimate a relevance score for each query–passage pair.  \n- The authors fine‑tune BERT to output a score \\(s_i\\) for each candidate passage \\(d_i\\) given a query \\(q\\), effectively turning the pre‑trained language model into a ranking model [4].  \n- Because BERT has been pre‑trained on large corpora with a bidirectional transformer architecture, it captures rich contextual information that is especially useful for judging the relevance of a passage to a query.  \n- When applied to the MS MARCO passage re‑ranking task, this simple adaptation yields state‑of‑the‑art results, outperforming the previous best system by 27 % (relative) in MRR@10 and also topping the leaderboard on TREC‑CAR [2].  \n- The success demonstrates that the two key ingredients—BERT’s powerful language‑modeling capabilities and the large, high‑quality MS MARCO dataset—combine to give a markedly better re‑ranking performance than earlier neural ranking models such as DRMM, KNRM, Co‑PACRR, or DUET [5].  \n\nThus, BERT improves passage re‑ranking by providing a highly expressive, fine‑tunable relevance scorer that leverages deep contextual understanding, leading to significant gains over prior methods.",
+    "abstained": false,
+    "grounding_label": "grounded",
+    "citation_map": {
+      "1": {
+        "source": "data/papers/passage_reranking_with_bert_2019.pdf",
+        "page": 0,
+        "reranker_score": 4.319212913513184
+      },
+      "2": {
+        "source": "data/papers/passage_reranking_with_bert_2019.pdf",
+        "page": 0,
+        "reranker_score": 2.545903205871582
+      },
+      "3": {
+        "source": "data/papers/passage_reranking_with_bert_2019.pdf",
+        "page": 3,
+        "reranker_score": 0.8318216800689697
+      },
+      "4": {
+        "source": "data/papers/passage_reranking_with_bert_2019.pdf",
+        "page": 0,
+        "reranker_score": 0.27774420380592346
+      },
+      "5": {
+        "source": "data/papers/passage_reranking_with_bert_2019.pdf",
+        "page": 0,
+        "reranker_score": -0.4637572765350342
+      }
+    }
+  },
+  {
+    "id": "q_013",
+    "question": "Why is reranking normally applied only after an initial retrieval stage?",
+    "answerable": true,
+    "answer": "Reranking is usually applied only after an initial retrieval stage because the reranking models (often cross‑encoders or other heavy neural scorers) are computationally expensive and can only be run on a limited set of candidates. The first retrieval step (e.g., BM25, DPR, or other lightweight scorers) quickly narrows the search space to a manageable number of top‑k passages, which are then fed to the reranker for a more fine‑grained re‑scoring. This two‑stage pipeline balances efficiency and accuracy, as shown in the experiments where the union of BM25 and DPR top‑2000 passages is reranked with a linear combination of BM25 and similarity scores [1]. The use of a cross‑encoder re‑ranker, which is far more costly than the initial retrieval, further motivates this staged approach [2].",
+    "abstained": false,
+    "grounding_label": "partially_grounded",
+    "citation_map": {
+      "1": {
+        "source": "data/papers/dense_passage_retrieval_2020.pdf",
+        "page": 4,
+        "reranker_score": -4.401662826538086
+      },
+      "2": {
+        "source": "data/papers/retrieval_augmented_generation_2020.pdf",
+        "page": 4,
+        "reranker_score": -5.458055019378662
+      },
+      "3": {
+        "source": "data/papers/attrscore_evaluating_attribution_2023.pdf",
+        "page": 17,
+        "reranker_score": -5.765371799468994
+      },
+      "4": {
+        "source": "data/papers/retrieval_augmented_generation_2020.pdf",
+        "page": 7,
+        "reranker_score": -7.81718635559082
+      },
+      "5": {
+        "source": "data/papers/retrieval_augmented_generation_2020.pdf",
+        "page": 18,
+        "reranker_score": -8.102935791015625
+      }
+    }
+  },
+  {
+    "id": "q_014",
+    "question": "Which benchmark collections are evaluated in the Passage Re-ranking with BERT paper?",
+    "answerable": true,
+    "answer": "The paper evaluates its re‑ranking system on two benchmark collections: the TREC‑CAR dataset and the MS MARCO passage re‑ranking dataset. [1] [5]",
+    "abstained": false,
+    "grounding_label": "grounded",
+    "citation_map": {
+      "1": {
+        "source": "data/papers/passage_reranking_with_bert_2019.pdf",
+        "page": 0,
+        "reranker_score": 4.449681282043457
+      },
+      "2": {
+        "source": "data/papers/passage_reranking_with_bert_2019.pdf",
+        "page": 0,
+        "reranker_score": 4.408809185028076
+      },
+      "3": {
+        "source": "data/papers/passage_reranking_with_bert_2019.pdf",
+        "page": 0,
+        "reranker_score": 3.0331716537475586
+      },
+      "4": {
+        "source": "data/papers/passage_reranking_with_bert_2019.pdf",
+        "page": 0,
+        "reranker_score": 1.9276560544967651
+      },
+      "5": {
+        "source": "data/papers/passage_reranking_with_bert_2019.pdf",
+        "page": 2,
+        "reranker_score": 0.6064938902854919
+      }
+    }
+  },
+  {
+    "id": "q_015",
+    "question": "What does attribution mean when evaluating a generated answer?",
+    "answerable": true,
+    "answer": "Attribution in this context refers to the citations or sources that a language model supplies to back up the statements it generates. Evaluating attribution means checking whether the model’s provided citations correctly support the facts in the answer, i.e., whether the cited evidence is accurate and relevant to the claim made. This is part of assessing factual precision in generated text [4].",
+    "abstained": false,
+    "grounding_label": "grounded",
+    "citation_map": {
+      "1": {
+        "source": "data/papers/retrieval_augmented_generation_2020.pdf",
+        "page": 4,
+        "reranker_score": -1.0890488624572754
+      },
+      "2": {
+        "source": "data/papers/retrieval_augmented_generation_2020.pdf",
+        "page": 4,
+        "reranker_score": -4.415583610534668
+      },
+      "3": {
+        "source": "data/papers/attrscore_evaluating_attribution_2023.pdf",
+        "page": 18,
+        "reranker_score": -4.591831207275391
+      },
+      "4": {
+        "source": "data/papers/attrscore_evaluating_attribution_2023.pdf",
+        "page": 1,
+        "reranker_score": -4.787407875061035
+      },
+      "5": {
+        "source": "data/papers/retrieval_augmented_generation_2020.pdf",
+        "page": 5,
+        "reranker_score": -4.826506614685059
+      }
+    }
+  },
+  {
+    "id": "q_016",
+    "question": "What is AttrScore designed to evaluate?",
+    "answerable": true,
+    "answer": "I don't have enough information in the provided papers.",
+    "abstained": true,
+    "grounding_label": "failed_to_answer",
+    "citation_map": {
+      "1": {
+        "source": "data/papers/attrscore_evaluating_attribution_2023.pdf",
+        "page": 2,
+        "reranker_score": -5.420540809631348
+      },
+      "2": {
+        "source": "data/papers/attrscore_evaluating_attribution_2023.pdf",
+        "page": 5,
+        "reranker_score": -7.820232391357422
+      },
+      "3": {
+        "source": "data/papers/attrscore_evaluating_attribution_2023.pdf",
+        "page": 1,
+        "reranker_score": -8.306829452514648
+      },
+      "4": {
+        "source": "data/papers/attrscore_evaluating_attribution_2023.pdf",
+        "page": 12,
+        "reranker_score": -8.359479904174805
+      },
+      "5": {
+        "source": "data/papers/attrscore_evaluating_attribution_2023.pdf",
+        "page": 2,
+        "reranker_score": -8.507976531982422
+      }
+    }
+  },
+  {
+    "id": "q_017",
+    "question": "Why can an answer with citations still be poorly grounded?",
+    "answerable": true,
+    "answer": "An answer can still be poorly grounded even when it includes citations because the presence of a citation does not guarantee that the cited material actually supports the claim. In the study, 36.0 % of supported sentences and 37.6 % of unsupported sentences contained citations, indicating little correlation between citation presence and factual precision [1]. Moreover, models such as PerplexityAI often copy search results that are largely irrelevant to the prompt, producing citations that do not substantiate the answer [4]. Annotation errors and the fact that external knowledge sources (e.g., Wikipedia) are not always fully factual can further contribute to poorly grounded responses [1].",
+    "abstained": false,
+    "grounding_label": "grounded",
+    "citation_map": {
+      "1": {
+        "source": "data/papers/attrscore_evaluating_attribution_2023.pdf",
+        "page": 5,
+        "reranker_score": -5.1543779373168945
+      },
+      "2": {
+        "source": "data/papers/retrieval_augmented_generation_2020.pdf",
+        "page": 9,
+        "reranker_score": -8.479434967041016
+      },
+      "3": {
+        "source": "data/papers/attrscore_evaluating_attribution_2023.pdf",
+        "page": 4,
+        "reranker_score": -9.335350036621094
+      },
+      "4": {
+        "source": "data/papers/attrscore_evaluating_attribution_2023.pdf",
+        "page": 3,
+        "reranker_score": -10.107170104980469
+      },
+      "5": {
+        "source": "data/papers/retrieval_augmented_generation_2020.pdf",
+        "page": 17,
+        "reranker_score": -10.336371421813965
+      }
+    }
+  },
+  {
+    "id": "q_018",
+    "question": "How does citation grounding help reduce hallucinations in a RAG system?",
+    "answerable": true,
+    "answer": "Citation grounding reduces hallucinations in a Retrieval‑Augmented Generation (RAG) system by anchoring the model’s output to factual information retrieved from an external knowledge source, such as Wikipedia. By conditioning generation on these retrieved passages, the model is less likely to fabricate details and more likely to produce text that is consistent with verifiable evidence. This grounding leads to fewer hallucinated facts and more factually correct responses compared to purely language‑model‑based generation [1][2]. Additionally, retrieval augmentation has been shown to lower hallucination rates in conversational settings, further supporting the benefit of citation grounding for reliable generation [4].",
+    "abstained": false,
+    "grounding_label": "partially_grounded",
+    "citation_map": {
+      "1": {
+        "source": "data/papers/retrieval_augmented_generation_2020.pdf",
+        "page": 9,
+        "reranker_score": -3.6652536392211914
+      },
+      "2": {
+        "source": "data/papers/retrieval_augmented_generation_2020.pdf",
+        "page": 5,
+        "reranker_score": -4.555447578430176
+      },
+      "3": {
+        "source": "data/papers/retrieval_augmented_generation_2020.pdf",
+        "page": 4,
+        "reranker_score": -7.042591571807861
+      },
+      "4": {
+        "source": "data/papers/attrscore_evaluating_attribution_2023.pdf",
+        "page": 12,
+        "reranker_score": -7.2432169914245605
+      },
+      "5": {
+        "source": "data/papers/retrieval_augmented_generation_2020.pdf",
+        "page": 17,
+        "reranker_score": -7.739406585693359
+      }
+    }
+  },
+  {
+    "id": "q_019",
+    "question": "Compare dense retrieval and BM25 for questions that use different wording than the source text.",
+    "answerable": true,
+    "answer": "Dense retrieval (e.g., DPR) and BM25 differ markedly when the question wording diverges from the wording in the source passages.  \n\n* **BM25** relies on exact word overlap. It scores passages high only when the query contains the same key terms that appear in the passage. Consequently, BM25 is fragile to lexical variation: if the question uses synonyms, paraphrases, or different phrasing, the overlap score drops, often yielding irrelevant passages even when the answer is present elsewhere in the text [5].  \n\n* **Dense retrieval** learns continuous embeddings for questions and passages. Because the embeddings capture semantic similarity, a dense retriever can match a question to a passage that uses different words but conveys the same meaning. This makes dense retrieval more robust to paraphrasing and lexical variation, and it typically yields higher top‑k retrieval accuracy on open‑domain QA datasets [3], [4].  \n\nIn practice, studies show that dense retrieval outperforms BM25 by 9–19 % absolute in top‑20 passage retrieval accuracy and improves end‑to‑end QA performance, especially on tasks where the question wording differs from the source text [3], [4]. Thus, for questions that use different wording than the source text, dense retrieval is generally preferable to BM25.",
+    "abstained": false,
+    "grounding_label": "grounded",
+    "citation_map": {
+      "1": {
+        "source": "data/papers/retrieval_augmented_generation_2020.pdf",
+        "page": 6,
+        "reranker_score": 4.40136194229126
+      },
+      "2": {
+        "source": "data/papers/dense_passage_retrieval_2020.pdf",
+        "page": 0,
+        "reranker_score": 4.34168004989624
+      },
+      "3": {
+        "source": "data/papers/dense_passage_retrieval_2020.pdf",
+        "page": 1,
+        "reranker_score": 2.9560015201568604
+      },
+      "4": {
+        "source": "data/papers/dense_passage_retrieval_2020.pdf",
+        "page": 0,
+        "reranker_score": 2.9474706649780273
+      },
+      "5": {
+        "source": "data/papers/dense_passage_retrieval_2020.pdf",
+        "page": 11,
+        "reranker_score": 2.788456439971924
+      }
+    }
+  },
+  {
+    "id": "q_020",
+    "question": "How do retrieval, reranking, and attribution evaluation complement each other in a RAG pipeline?",
+    "answerable": true,
+    "answer": "Retrieval, reranking, and attribution evaluation each play a distinct but interlocking role in a Retrieval‑Augmented Generation (RAG) pipeline.  \n\n1. **Retrieval** supplies the model with a set of candidate documents that contain information relevant to the query.  In RAG the retriever is initialized with DPR, which is trained on Natural Questions and TriviaQA, and the system learns to retrieve useful passages during fine‑tuning.  Ablation studies show that a learned retriever improves performance on all tasks, underscoring its centrality to the pipeline [3].  \n\n2. **Reranking** (when used) refines the initial retrieval set by scoring each document for its relevance to the specific question.  The DPR‑based RAG system is compared to a DPR QA system that employs a BERT‑based “cross‑encoder” re‑ranker; the comparison demonstrates that RAG can achieve state‑of‑the‑art results without an explicit re‑ranker, but the re‑ranking step can still be beneficial for fine‑grained relevance assessment [1].  \n\n3. **Attribution evaluation** checks whether the generated answer is grounded in the retrieved documents.  Human‑evaluation protocols (e.g., factuality annotation) and automatic metrics that verify the presence of a gold article in the top‑retrieved set (90 % of the time in the top 10) provide evidence that the model’s outputs are supported by the retrieved evidence.  This evaluation ensures that the generation step does not hallucinate facts and that the answer can be traced back to the evidence, thereby improving trustworthiness [3].  \n\nTogether, retrieval supplies evidence, reranking sharpens that evidence, and attribution evaluation verifies that the generated answer actually uses the evidence, creating a robust, grounded RAG system.",
+    "abstained": false,
+    "grounding_label": "partially_grounded",
+    "citation_map": {
+      "1": {
+        "source": "data/papers/retrieval_augmented_generation_2020.pdf",
+        "page": 4,
+        "reranker_score": -1.3680267333984375
+      },
+      "2": {
+        "source": "data/papers/retrieval_augmented_generation_2020.pdf",
+        "page": 16,
+        "reranker_score": -2.809473991394043
+      },
+      "3": {
+        "source": "data/papers/retrieval_augmented_generation_2020.pdf",
+        "page": 6,
+        "reranker_score": -3.2350354194641113
+      },
+      "4": {
+        "source": "data/papers/retrieval_augmented_generation_2020.pdf",
+        "page": 4,
+        "reranker_score": -3.3253064155578613
+      },
+      "5": {
+        "source": "data/papers/retrieval_augmented_generation_2020.pdf",
+        "page": 7,
+        "reranker_score": -3.5349621772766113
+      }
+    }
+  },
+  {
+    "id": "q_021",
+    "question": "What embedding model was used to index the papers in this project?",
+    "answerable": false,
+    "answer": "I don't have enough information in the provided papers.",
+    "abstained": true,
+    "citation_map": {
+      "1": {
+        "source": "data/papers/retrieval_augmented_generation_2020.pdf",
+        "page": 8,
+        "reranker_score": 2.0888617038726807
+      },
+      "2": {
+        "source": "data/papers/retrieval_augmented_generation_2020.pdf",
+        "page": 3,
+        "reranker_score": 0.5448422431945801
+      },
+      "3": {
+        "source": "data/papers/retrieval_augmented_generation_2020.pdf",
+        "page": 7,
+        "reranker_score": -3.402899742126465
+      },
+      "4": {
+        "source": "data/papers/retrieval_augmented_generation_2020.pdf",
+        "page": 1,
+        "reranker_score": -5.169606685638428
+      },
+      "5": {
+        "source": "data/papers/retrieval_augmented_generation_2020.pdf",
+        "page": 3,
+        "reranker_score": -5.385010719299316
+      }
+    }
+  },
+  {
+    "id": "q_022",
+    "question": "What is the current price of Qdrant Cloud?",
+    "answerable": false,
+    "answer": "I don't have enough information in the provided papers.",
+    "abstained": true,
+    "citation_map": {
+      "1": {
+        "source": "data/papers/attrscore_evaluating_attribution_2023.pdf",
+        "page": 1,
+        "reranker_score": -11.005574226379395
+      },
+      "2": {
+        "source": "data/papers/attrscore_evaluating_attribution_2023.pdf",
+        "page": 17,
+        "reranker_score": -11.240798950195312
+      },
+      "3": {
+        "source": "data/papers/retrieval_augmented_generation_2020.pdf",
+        "page": 18,
+        "reranker_score": -11.251112937927246
+      },
+      "4": {
+        "source": "data/papers/retrieval_augmented_generation_2020.pdf",
+        "page": 5,
+        "reranker_score": -11.260347366333008
+      },
+      "5": {
+        "source": "data/papers/dense_passage_retrieval_2020.pdf",
+        "page": 6,
+        "reranker_score": -11.271163940429688
+      }
+    }
+  },
+  {
+    "id": "q_023",
+    "question": "Who won the 2026 FIFA World Cup?",
+    "answerable": false,
+    "answer": "I don't have enough information in the provided papers.",
+    "abstained": true,
+    "citation_map": {
+      "1": {
+        "source": "data/papers/retrieval_augmented_generation_2020.pdf",
+        "page": 4,
+        "reranker_score": -9.1731538772583
+      },
+      "2": {
+        "source": "data/papers/retrieval_augmented_generation_2020.pdf",
+        "page": 7,
+        "reranker_score": -10.793651580810547
+      },
+      "3": {
+        "source": "data/papers/dense_passage_retrieval_2020.pdf",
+        "page": 12,
+        "reranker_score": -10.840133666992188
+      },
+      "4": {
+        "source": "data/papers/retrieval_augmented_generation_2020.pdf",
+        "page": 4,
+        "reranker_score": -10.938624382019043
+      },
+      "5": {
+        "source": "data/papers/retrieval_augmented_generation_2020.pdf",
+        "page": 17,
+        "reranker_score": -10.952378273010254
+      }
+    }
+  },
+  {
+    "id": "q_024",
+    "question": "What GPU hardware did the authors use for every experiment in all four papers?",
+    "answerable": false,
+    "answer": "I don't have enough information in the provided papers.",
+    "abstained": true,
+    "citation_map": {
+      "1": {
+        "source": "data/papers/dense_passage_retrieval_2020.pdf",
+        "page": 6,
+        "reranker_score": -2.1654014587402344
+      },
+      "2": {
+        "source": "data/papers/retrieval_augmented_generation_2020.pdf",
+        "page": 16,
+        "reranker_score": -5.698589324951172
+      },
+      "3": {
+        "source": "data/papers/attrscore_evaluating_attribution_2023.pdf",
+        "page": 11,
+        "reranker_score": -6.421640872955322
+      },
+      "4": {
+        "source": "data/papers/attrscore_evaluating_attribution_2023.pdf",
+        "page": 7,
+        "reranker_score": -8.925262451171875
+      },
+      "5": {
+        "source": "data/papers/attrscore_evaluating_attribution_2023.pdf",
+        "page": 10,
+        "reranker_score": -9.25142765045166
+      }
+    }
+  }
+]

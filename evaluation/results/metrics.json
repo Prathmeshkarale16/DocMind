@@ -1,0 +1,41 @@
+{
+  "benchmark": {
+    "answerable_questions": 20,
+    "unanswerable_questions": 4,
+    "metric_note": "Source recall checks whether a gold PDF appears in retrieved results; it does not prove the exact answer-bearing chunk was retrieved."
+  },
+  "phase1_dense_vector_only": {
+    "source_recall_at_5": 0.95,
+    "hits": 19,
+    "total": 20,
+    "fully_grounded_rate": 0.4,
+    "partially_grounded_rate": 0.05,
+    "hallucination_rate": 0.05,
+    "failed_to_answer_rate": 0.5,
+    "abstention_accuracy": 0.5
+  },
+  "phase2_hybrid_rrf": {
+    "source_recall_at_20": 1.0,
+    "hits": 20,
+    "total": 20
+  },
+  "phase3_hybrid_crossencoder": {
+    "source_recall_at_5": 0.9,
+    "hits": 18,
+    "total": 20
+  },
+  "phase4_citation_grounding": {
+    "fully_grounded_rate": 0.75,
+    "partially_grounded_rate": 0.15,
+    "hallucination_rate": 0.05,
+    "failed_to_answer_rate": 0.05,
+    "abstention_accuracy": 1.0,
+    "correct_abstentions": 4,
+    "unanswerable_total": 4
+  },
+  "comparison_note": {
+    "same_rubric": true,
+    "hallucination_rate_change": 0.0,
+    "conclusion": "Both Phase 1 and Phase 4 had a 5% hallucination rate on this small benchmark. Phase 4 improved fully grounded answers from 40% to 75% and reduced failed-to-answer cases from 50% to 5%. Do not claim a hallucination-rate reduction."
+  }
+}

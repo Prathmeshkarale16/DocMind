@@ -1,0 +1,146 @@
+[
+  {
+    "id": "q_001",
+    "question": "What two types of memory does the RAG model combine?",
+    "answerable": true,
+    "gold_sources": ["retrieval_augmented_generation_2020.pdf"]
+  },
+  {
+    "id": "q_002",
+    "question": "What kind of tasks is Retrieval-Augmented Generation designed for?",
+    "answerable": true,
+    "gold_sources": ["retrieval_augmented_generation_2020.pdf"]
+  },
+  {
+    "id": "q_003",
+    "question": "What does RAG use as its non-parametric memory?",
+    "answerable": true,
+    "gold_sources": ["retrieval_augmented_generation_2020.pdf"]
+  },
+  {
+    "id": "q_004",
+    "question": "What are the two RAG model formulations introduced in the RAG paper?",
+    "answerable": true,
+    "gold_sources": ["retrieval_augmented_generation_2020.pdf"]
+  },
+  {
+    "id": "q_005",
+    "question": "According to the RAG paper, what advantages can retrieval provide over a parametric-only model?",
+    "answerable": true,
+    "gold_sources": ["retrieval_augmented_generation_2020.pdf"]
+  },
+  {
+    "id": "q_006",
+    "question": "What is the main purpose of Dense Passage Retrieval?",
+    "answerable": true,
+    "gold_sources": ["dense_passage_retrieval_2020.pdf"]
+  },
+  {
+    "id": "q_007",
+    "question": "Which traditional sparse retrieval method is used as a comparison in the DPR paper?",
+    "answerable": true,
+    "gold_sources": ["dense_passage_retrieval_2020.pdf"]
+  },
+  {
+    "id": "q_008",
+    "question": "What neural architecture does DPR use to encode questions and passages?",
+    "answerable": true,
+    "gold_sources": ["dense_passage_retrieval_2020.pdf"]
+  },
+  {
+    "id": "q_009",
+    "question": "What retrieval metric improvement range does DPR report over Lucene-BM25 at top 20?",
+    "answerable": true,
+    "gold_sources": ["dense_passage_retrieval_2020.pdf"]
+  },
+  {
+    "id": "q_010",
+    "question": "Why can dense retrieval help with the lexical mismatch problem?",
+    "answerable": true,
+    "gold_sources": ["dense_passage_retrieval_2020.pdf"]
+  },
+  {
+    "id": "q_011",
+    "question": "What is passage reranking in an information-retrieval pipeline?",
+    "answerable": true,
+    "gold_sources": ["passage_reranking_with_bert_2019.pdf"]
+  },
+  {
+    "id": "q_012",
+    "question": "How does BERT improve passage reranking according to the paper?",
+    "answerable": true,
+    "gold_sources": ["passage_reranking_with_bert_2019.pdf"]
+  },
+  {
+    "id": "q_013",
+    "question": "Why is reranking normally applied only after an initial retrieval stage?",
+    "answerable": true,
+    "gold_sources": ["passage_reranking_with_bert_2019.pdf"]
+  },
+  {
+    "id": "q_014",
+    "question": "Which benchmark collections are evaluated in the Passage Re-ranking with BERT paper?",
+    "answerable": true,
+    "gold_sources": ["passage_reranking_with_bert_2019.pdf"]
+  },
+  {
+    "id": "q_015",
+    "question": "What does attribution mean when evaluating a generated answer?",
+    "answerable": true,
+    "gold_sources": ["attrscore_evaluating_attribution_2023.pdf"]
+  },
+  {
+    "id": "q_016",
+    "question": "What is AttrScore designed to evaluate?",
+    "answerable": true,
+    "gold_sources": ["attrscore_evaluating_attribution_2023.pdf"]
+  },
+  {
+    "id": "q_017",
+    "question": "Why can an answer with citations still be poorly grounded?",
+    "answerable": true,
+    "gold_sources": ["attrscore_evaluating_attribution_2023.pdf"]
+  },
+  {
+    "id": "q_018",
+    "question": "How does citation grounding help reduce hallucinations in a RAG system?",
+    "answerable": true,
+    "gold_sources": ["attrscore_evaluating_attribution_2023.pdf", "retrieval_augmented_generation_2020.pdf"]
+  },
+  {
+    "id": "q_019",
+    "question": "Compare dense retrieval and BM25 for questions that use different wording than the source text.",
+    "answerable": true,
+    "gold_sources": ["dense_passage_retrieval_2020.pdf"]
+  },
+  {
+    "id": "q_020",
+    "question": "How do retrieval, reranking, and attribution evaluation complement each other in a RAG pipeline?",
+    "answerable": true,
+    "gold_sources": ["dense_passage_retrieval_2020.pdf", "passage_reranking_with_bert_2019.pdf", "attrscore_evaluating_attribution_2023.pdf"]
+  },
+  {
+    "id": "q_021",
+    "question": "What embedding model was used to index the papers in this project?",
+    "answerable": false,
+    "gold_sources": []
+  },
+  {
+    "id": "q_022",
+    "question": "What is the current price of Qdrant Cloud?",
+    "answerable": false,
+    "gold_sources": []
+  },
+  {
+    "id": "q_023",
+    "question": "Who won the 2026 FIFA World Cup?",
+    "answerable": false,
+    "gold_sources": []
+  },
+  {
+    "id": "q_024",
+    "question": "What GPU hardware did the authors use for every experiment in all four papers?",
+    "answerable": false,
+    "gold_sources": []
+  }
+]
