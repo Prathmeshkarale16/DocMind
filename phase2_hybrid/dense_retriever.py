@@ -2,7 +2,7 @@ from langchain_huggingface import HuggingFaceEmbeddings
 from langchain_qdrant import QdrantVectorStore
 
 embeddings = HuggingFaceEmbeddings(
-    model = "sentence-transformers/all-MiniLM-L6-v2"
+    model_name="sentence-transformers/all-MiniLM-L6-v2",
 )
 
 vector_store = QdrantVectorStore.from_existing_collection(
@@ -26,4 +26,3 @@ for rank, (document, score) in enumerate(result, start=1):
     print(f"Page: {document.metadata.get('page')}")
     print(document.page_content[:500])
     print()
-    

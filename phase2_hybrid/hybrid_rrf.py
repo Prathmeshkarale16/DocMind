@@ -22,8 +22,7 @@ text_splitter = RecursiveCharacterTextSplitter(
 chunks = text_splitter.split_documents(docs)
 
 dense_embeddings = HuggingFaceEmbeddings(
-    model = "sentence-transformers/all-MiniLM-L6-v2",
-    model_kwargs={"local_files_only": True}
+    model_name="sentence-transformers/all-MiniLM-L6-v2",
 )
 
 sparse_embedding = FastEmbedSparse(

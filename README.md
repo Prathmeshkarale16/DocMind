@@ -20,6 +20,16 @@ python3 phase4_grounding/grounding.py
 python3 -m evaluation.evaluate
 ```
 
+## Streamlit research assistant
+
+Run the web interface from the repository root:
+
+```bash
+streamlit run streamlit_app.py
+```
+
+Upload PDFs in the sidebar and select **Process documents** to add new papers to the existing local hybrid Qdrant index. Set `GROQ_API_KEY` in `.env` for question answering. Answers include source passages and page metadata; **Retrieval Details** shows the available hybrid candidates, CrossEncoder ranking, and final LLM context. The current Qdrant hybrid API does not expose separate dense, BM25, or RRF results.
+
 ## Results on the fixed 24-question benchmark
 
 | Phase | Method | Metric |

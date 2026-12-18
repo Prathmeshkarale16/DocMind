@@ -1,3 +1,8 @@
+from pathlib import Path
+import sys
+
+sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+
 from langchain_community.document_loaders import PyPDFDirectoryLoader
 from langchain_text_splitters import RecursiveCharacterTextSplitter
 from langchain_huggingface import HuggingFaceEmbeddings
@@ -5,6 +10,7 @@ from langchain_qdrant import QdrantVectorStore
 from langchain_groq import ChatGroq
 from langchain_core.prompts import PromptTemplate
 from dotenv import load_dotenv
+from phase4_grounding.config import GROQ_MODEL_NAME
 
 load_dotenv()
 
@@ -74,7 +80,7 @@ prompt = PromptTemplate.from_template(
 )
 
 llm = ChatGroq(
-    model= "llama-3.3-70b-versatile",
+    model="openai/gpt-oss-120b",
     temperature=0
 )
 

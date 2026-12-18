@@ -10,7 +10,6 @@ query = "What is Dense Passage Retrieval?"
 
 dense_embeddings = HuggingFaceEmbeddings(
     model_name="sentence-transformers/all-MiniLM-L6-v2",
-    model_kwargs={"local_files_only": True},
 )
 
 sparse_embedding = FastEmbedSparse(
@@ -30,7 +29,7 @@ hybrid_results = hybrid_store.similarity_search(
     k=20,
 )
 reranker = CrossEncoder(
-     "cross-encoder/ms-marco-MiniLM-L-6-v2"
+     "cross-encoder/ms-marco-MiniLM-L-6-v2",
 )
 
 query_chunk_pairs = []
